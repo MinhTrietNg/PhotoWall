@@ -13,15 +13,16 @@ import { useBackend } from '@/lib/backend';
 import styles from './Welcome.module.css';
 
 /**
- * Two strips fan out like held cards: the GDGoC frame and F05 GDGoC Photowall.
+ * Three strips fan out like held cards: F01 GDGoC, F05 GDGoC Photowall, F06 DevFest.
  *
  * Their slots stay empty on purpose. The artboard fills them with pastel
  * silhouettes, but Foundations marks those as mockup-only — production shows
  * real photos — and a guest who has not started has none to show.
  */
 const FAN = [
-  { id: 'f01-gdgoc', rotate: -10, top: 4 },
-  { id: 'f05-devfest', rotate: 8, top: 0 },
+  { id: 'f01-gdgoc', rotate: -13, top: 6 },
+  { id: 'f05-devfest', rotate: -1, top: 2 },
+  { id: 'f06-devfest-sgu-2026', rotate: 11, top: 0 },
 ] as const;
 
 export function Welcome() {
