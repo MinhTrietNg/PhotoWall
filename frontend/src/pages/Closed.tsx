@@ -9,7 +9,6 @@ import { useEffect, useState } from 'react';
 import { Screen } from '@/components/Screen';
 import { ButtonLink } from '@/components/Button';
 import { Icon } from '@/components/Icon';
-import { PartnerLine } from '@/components/PartnerLine';
 import { useBackend } from '@/lib/backend';
 import styles from './Closed.module.css';
 
@@ -21,10 +20,6 @@ export function Closed() {
 
   return (
     <Screen>
-      <div className={styles.partner}>
-        <PartnerLine />
-      </div>
-
       <div className={styles.body}>
         <span className={styles.disc} aria-hidden="true">
           <Icon name="lock" size={48} />

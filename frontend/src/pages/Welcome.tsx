@@ -6,7 +6,6 @@ import { useEffect, useState } from 'react';
 import { Screen } from '@/components/Screen';
 import { ButtonLink } from '@/components/Button';
 import { Icon } from '@/components/Icon';
-import { PartnerLine } from '@/components/PartnerLine';
 import { PhotoWallFrame } from '@/features/frames/PhotoWallFrame';
 import { useFrames } from '@/features/frames/useFrames';
 import { track } from '@/lib/analytics';
@@ -14,18 +13,15 @@ import { useBackend } from '@/lib/backend';
 import styles from './Welcome.module.css';
 
 /**
- * The four strips fan out like held cards, one per frame in the set.
- * Rotations and offsets are from the artboard.
+ * Two strips fan out like held cards: the GDGoC frame and F05 GDGoC Photowall.
  *
  * Their slots stay empty on purpose. The artboard fills them with pastel
  * silhouettes, but Foundations marks those as mockup-only — production shows
  * real photos — and a guest who has not started has none to show.
  */
 const FAN = [
-  { id: 'f01-gdgoc', rotate: -16, top: 7 },
-  { id: 'f02-aws', rotate: -7, top: 3 },
-  { id: 'f03-isf', rotate: 3, top: 1 },
-  { id: 'f04-collab', rotate: 13, top: 0 },
+  { id: 'f01-gdgoc', rotate: -10, top: 4 },
+  { id: 'f05-devfest', rotate: 8, top: 0 },
 ] as const;
 
 export function Welcome() {
@@ -43,10 +39,6 @@ export function Welcome() {
 
   return (
     <Screen>
-      <div className={styles.partner}>
-        <PartnerLine />
-      </div>
-
       {/*
         Decorative only — the whole zone is hidden from assistive tech.
         The inner box keeps the artboard's 290px composition at its original

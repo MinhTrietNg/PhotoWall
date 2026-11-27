@@ -2,6 +2,34 @@
   "canvas": [1080, 3400],
   "frames": [
     {
+      "id": "f06-devfest-sgu-2026",
+      "name": "Frame / F06 DevFest SGU 2026",
+      "label": "Khung 06",
+      "title": "DevFest on Campus SGU 2026",
+      "overlay": "frame-f06-devfest-sgu-2026.webp",
+      "slots": [
+        [170, 520, 740, 520],
+        [170, 1100, 740, 520],
+        [170, 1680, 740, 520],
+        [170, 2260, 740, 520]
+      ],
+      "r": 36
+    },
+    {
+      "id": "f05-devfest",
+      "name": "Frame / F05 GDGoC Photowall",
+      "label": "Khung 05",
+      "title": "GDGoC Photowall",
+      "overlay": "frame-f05-gdgoc-photowall-v2.webp",
+      "slots": [
+        [170, 450, 740, 540],
+        [170, 1054, 740, 540],
+        [170, 1658, 740, 540],
+        [170, 2262, 740, 540]
+      ],
+      "r": 36
+    },
+    {
       "id": "f04-collab",
       "name": "Frame / F04 Collab",
       "label": "Khung 04",

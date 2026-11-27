@@ -1,10 +1,4 @@
-.partner {
-  display: flex;
-  justify-content: center;
-  padding: var(--pw-space-5) var(--pw-gutter) 0;
-}
-
-/* Centred in the space between the partner line and the CTA stack. */
+/* Centred in the space above the CTA stack. */
 .body {
   flex-grow: 1;
   display: flex;
