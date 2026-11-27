@@ -171,21 +171,6 @@
   line-height: 1.35;
 }
 
-/*
- * Centred as a row, but the text itself is not: at 390 the line wraps, and the
- * artboard wraps it flush left beside the icon.
- */
-.helper {
-  margin: 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: var(--pw-space-2);
-  font: var(--pw-type-body-s);
-  font-weight: 600;
-  color: var(--pw-ink-2);
-}
-
 @keyframes floaty {
   0%,
   100% {

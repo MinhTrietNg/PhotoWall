@@ -103,10 +103,6 @@ export function Welcome() {
         <ButtonLink to="/name" block iconStart={<Icon name="photoCamera" />}>
           Bắt đầu chụp ảnh
         </ButtonLink>
-        <p className={styles.helper}>
-          <Icon name="monitor" size={16} />
-          Dải ảnh của bạn sẽ hiện trên màn hình lớn tại gian hàng
-        </p>
       </div>
     </Screen>
   );
